@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hola a todos
+Mi nombre es **Diego** tengo 20 años y actualmente estoy estudiando la carrera de Ingenieria en Sistemas Computacionales, no soy muy bueno en el ingles pero estoy trabajando en ello, de los lenguajes que domino son ninguno ya que no he llegado a tal nivel todavia pero con el que estoy trabajando actualmente es con **`JavaScript`**, no lo domino al 100 pero ya es un avance,he trabajado con `Java, Python, C y C++` (este último para saber como funcionan algunos sensores)
 
 <!--
 **Diegisss/Diegisss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
