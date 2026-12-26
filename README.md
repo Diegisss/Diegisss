@@ -1,8 +1,14 @@
 # ***Sobre mí***
 <div align="justify">
  
-Mi nombre es **Diego**, tengo 20 años y actualmente estoy estudiando la carrera de Ingeniería en Sistemas Computacionales. No soy muy bueno en el inglés, pero estoy trabajando en ello. Todavía no me considero experto en ningún lenguaje, pero en el que más estoy avanzando es **`JavaScript`** (aún estoy aprendiendo sobre él). Por otra parte, he trabajado con `Java`, `Python`, `C` y `C++` (este último para saber cómo funcionan algunos sensores) y los demás lenguajes que mencioné los he trabajado en la universidad.
+Mi nombre es **Diego**, tengo 20 años y actualmente estoy estudiando la carrera de Ingeniería en Sistemas Computacionales. No soy muy bueno en el inglés, pero estoy trabajando en ello. Todavía no me considero experto en ningún lenguaje, pero en el que más estoy avanzando es **`JavaScript`** (aún estoy aprendiendo sobre él). Por otra parte, he trabajado con `Java`, `Python`, `PHP`, `C` y `C++` (este último para saber cómo funcionan algunos sensores) y los demás lenguajes que mencioné los he trabajado en la universidad. He trabajado también con motores de base de datos como lo son `PostgreSQL` y `MySQL`, podriamos contar con `SQL Server` pero no lo use para casi nada, entonces no lo tome en cuenta, sin embargo si lo conozco. En cuanto a el desarrollo y creación de paginas web utilizo el lenguaje de etiquetas `HTML`, uso `CSS` y a veces utilizó `Bootstrap`. Para alojamiento de código utilizó `Github` y para aplicar los cambios o cosas así dentro de mi editor de código que es `Visual Studio Code` utilizo `Git`. Por último el Sistema Operativo en el que suelo trabajar es `Linux` con la distribución de `Arch Linux` debido a que tengo más libertad al modificar cosas (tengo el control total de la arquitectura).
 
+</div>
+
+## ***Tecnologías y Herramientas***
+<div align="center">
+ <img src="https://skillicons.dev/icons?i=js,php,postgres,html,css,bootstrap,vscode,git,github,linux,arch"><br>
+ <sub>Tecnologías que utilizo actualmente</sub>
 </div>
 
 ## ***Pasatiempos***
@@ -22,7 +28,7 @@ Ahora les contaré de mis pasatiempos; a decir verdad no tengo **TANTOOOOS** que
 
 ## ***Mi progreso en LeetCode***
 <div align="center">
- <img src="https://leetcard.jacoblin.cool/2NeU9gUnKC?theme=unicorn">
+ <img src="https://leetcard.jacoblin.cool/2NeU9gUnKC?theme=unicorn&font=Paprika&ext=contest">
  <br>
  <sub><b>DiegoJE</b> - Mis estadisticas en LeetCode</sub>
 </div>
