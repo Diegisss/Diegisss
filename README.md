@@ -1,8 +1,15 @@
 # ***Sobre mí***
+<div align="justify">
+ 
 Mi nombre es **Diego**, tengo 20 años y actualmente estoy estudiando la carrera de Ingeniería en Sistemas Computacionales. No soy muy bueno en el inglés, pero estoy trabajando en ello. Todavía no me considero experto en ningún lenguaje, pero en el que más estoy avanzando es **`JavaScript`** (aún estoy aprendiendo sobre él). Por otra parte, he trabajado con `Java`, `Python`, `C` y `C++` (este último para saber cómo funcionan algunos sensores) y los demás lenguajes que mencioné los he trabajado en la universidad.
 
+</div>
+
 ## ***Pasatiempos***
+<div align="justify">
+
 Ahora les contaré de mis pasatiempos; a decir verdad no tengo **TANTOOOOS** que digamos, pero al final cuentan como pasatiempos, así que ahí van:
+ 
  - **Realizar ejercicios de `LeetCode`:** Este pasatiempo es de mis favoritos porque me dejan pensando muchísimo y son bastante entretenidos hasta cierto punto, porque pueden hacerte creer que ya tienes la solución y, **PAM**, resulta que no, que ni siquiera estás cerca de resolverlo.
    
  - **Probar cosas nuevas**:
@@ -10,3 +17,13 @@ Ahora les contaré de mis pasatiempos; a decir verdad no tengo **TANTOOOOS** que
    - Si hablamos de cosas que no tengan que ver con la programación serían: `probar un platillo completamente diferente a los que he probado, jugar un nuevo DLC de mi juego favorito, platinar algún juego en específico, salir con mi novia, probar un platillo hecho por mi mujer, etc.`
 
  - **Aprender sobre electrónica**: Nunca está de más estudiar más allá de lo que te enseñan en la universidad, además de que a veces se me ocurren unas ideas locas (algunas un poco malvadas) pero como no tengo el conocimiento suficiente para hacerlas, recurro a investigar sobre cómo hacerlas... aunque luego las dejo inconclusas.
+
+</div>
+
+## ***Mi progreso en LeetCode***
+<div align="center">
+ <img src="https://leetcard.jacoblin.cool/2NeU9gUnKC?theme=unicorn">
+ <br>
+ <sub><b>DiegoJE</b> - Mis estadisticas en LeetCode</sub>
+</div>
+
