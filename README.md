@@ -1,3 +1,7 @@
+<a href="https://leetcode.com/u/2NeU9gUnKC/"><img src="https://img.shields.io/badge/LeetCode-DiegoJE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"></a>
+<a href="https://www.linkedin.com/in/diego-jaimes-escobar-57798139b/"><img src="https://img.shields.io/badge/LinkedIn-Diego%20Jaimes%20Escobar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+
+
 # ***Sobre mí***
 <div align="justify">
  
@@ -34,4 +38,3 @@ Ahora les contaré de mis pasatiempos; a decir verdad no tengo **TANTOOOOS** que
  <br>
  <sub><b>DiegoJE</b> - Mis estadísticas en LeetCode.</sub>
 </div>
-
