@@ -32,7 +32,7 @@ Ahora les contaré de mis pasatiempos; a decir verdad no tengo **TANTOOOOS** que
 
 </div>
 
-## ***Mi progreso en LeetCode***
+## ***Mi Progreso en LeetCode***
 <div align="center">
  <img src="https://leetcard.jacoblin.cool/2NeU9gUnKC?theme=unicorn&font=Paprika&ext=contest">
  <br>
